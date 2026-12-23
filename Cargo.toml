@@ -53,7 +53,7 @@ calamine = "0.34"
 chrono = { version = "0.4", features = ["serde"] }
 indexmap = { version = "2", features = ["serde"] }
 ipnet = { version = "2.11", features = ["serde"] }
-maxminddb = "0.28.1"
+maxminddb = "0.31.0"
 regex = "1"
 reqwest = { version = "0.13.1", default-features = false, features = ["rustls-no-provider", "json"] }
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
